@@ -1,0 +1,31 @@
+/* Custom Styling for Streamlit Sales Dashboard */
+.stMetric {
+    background-color: #f7f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+[data-testid="stMetricValue"] {
+    color: #1e3a8a;
+    font-size: 2rem;
+}
+
+[data-testid="stMetricLabel"] {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #4b5563;
+}
+
+/* Make headers look cleaner */
+h1, h2, h3 {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: #1f2937;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #f3f4f6;
+    border-right: 1px solid #e5e7eb;
+}
